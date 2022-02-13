@@ -1,4 +1,6 @@
-Todo el proceso presentado a continuación se realiza en RStudio
+## Realizado por : Shirley Sánchez Sedano
+
+A continuación se realiza la documentación del proceso de homogenización de la base "Ask a Manager" para poderlos analizar y visualizar por medio de un dashboard. Todo el proceso presentado a continuación se realiza en RStudio
 
 ```{r,echo=FALSE,message=FALSE,warning=FALSE}
 ##Librerias necesarias
@@ -11,11 +13,6 @@ library(xlsx)
 ## Limpieza de la base de datos:
 
 Se procede primero a cargar la base de datos
-
-```{r,echo=FALSE,message=FALSE,warning=FALSE}
-##Ubicacion
-setwd("C:/Users/ASUS/Desktop/MAESTRIA/2_SEMESTRE/1_CICLO/VISUALIZACION_Y_STORYTELLIG/3_SEMANA")
-```
 
 ```{r,echo=T,message=FALSE,warning=FALSE}
 Informacion <- read_excel("Ask A Manager Salary Survey 2021 (Responses).xlsx")
@@ -163,11 +160,7 @@ Para este punto se dejará tanto el tipo como el nombre de las variables igual a
 
 Para realizar el cambio de moneda se usa el valor de las divisas para el 13 de febrero del 2022 según la información proporcionada por Google Finance. Además hay que aclarar que todos los cambios se realizarán con respecto a la variable "Currency" y cuando la divisa sea igual a "Other" se tomará como USD, esto debido a que no se cuenta con mucho tiempo para realizar todos los cambios. 
 
-Para crear las dos variables anteriores se ejecuta el siguiente código donde primero los valores NA de la variable "Other monetary comp" se convertiran a cero y posteriormente se realiza el cambio de divisa
-
-```{r,echo=FALSE,message=FALSE,warning=FALSE}
-Informacion$`Other monetary comp`<-as.numeric(Informacion$`Other monetary comp`)
-```
+Para crear las dos variables anteriores se ejecuta el siguiente código donde primero los valores NA de la variable "Other monetary comp" se convertirán a cero y posteriormente se realiza el cambio de divisa
 
 ```{r,echo=TRUE,message=FALSE,warning=FALSE}
 ## Cambiar los valores NA de la variable "Other monetary comp"
