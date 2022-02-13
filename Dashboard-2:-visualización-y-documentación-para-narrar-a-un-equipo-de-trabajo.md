@@ -1,4 +1,4 @@
-## Realizado por : Shirley Sánchez Sedano
+### Realizado por : Shirley Sánchez Sedano
 
 A continuación se realiza la documentación del proceso de homogenización de la base "Ask a Manager" para poderlos analizar y visualizar por medio de un dashboard. Todo el proceso presentado a continuación se realiza en RStudio
 
