@@ -1,6 +1,6 @@
 ### Realizado por : Shirley Sánchez Sedano
 
-A continuación se realiza la documentación del proceso de homogenización de la base "Ask a Manager" para poderlos analizar y visualizar por medio de un dashboard. Todo el proceso presentado a continuación se realiza en RStudio
+A continuación se realiza la documentación del proceso de homogenización de la base "Ask a Manager" para poderlos analizar y visualizar por medio de un dashboard en google data studio. Todo el proceso presentado a continuación se realiza en RStudio
 
 ```{r,echo=FALSE,message=FALSE,warning=FALSE}
 ##Librerias necesarias
@@ -12,7 +12,7 @@ library(xlsx)
 
 ## Limpieza de la base de datos:
 
-Se procede primero a cargar la base de datos. La base de datos original se puede descargar en el siguiente [link]
+Se procede primero a cargar la base de datos. La base de datos original se puede descargar en el siguiente [enlace](https://github.com/dssanchezs21/Visualizacion_y_storitelling/blob/main/Ask%20A%20Manager%20Salary%20Survey%202021%20(Responses).xlsx)
 
 ```{r,echo=T,message=FALSE,warning=FALSE}
 Informacion <- read_excel("Ask A Manager Salary Survey 2021 (Responses).xlsx")
