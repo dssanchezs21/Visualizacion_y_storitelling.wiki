@@ -10,7 +10,7 @@ library(qdap)
 library(xlsx)
 ```
 
-## Limpieza de la base de datos:
+## 1.Limpieza de la base de datos:
 
 Se procede primero a cargar la base de datos. La base de datos original se puede descargar en el siguiente [enlace](https://github.com/dssanchezs21/Visualizacion_y_storitelling/blob/main/Ask%20A%20Manager%20Salary%20Survey%202021%20(Responses).xlsx)
 
@@ -542,3 +542,5 @@ El mismo procedimiento planteado anteriomente con la variable "Country" se reali
 Posteriormente se extrae la base de datos para realizar en dashboard en google data studio
 
 La anterior documentación se puede descargar como un archivo PDF en el siguiente [link](https://github.com/dssanchezs21/Visualizacion_y_storitelling/blob/main/Documentacion.pdf)
+
+## 2.Dashboard:
