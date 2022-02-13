@@ -12,7 +12,7 @@ library(xlsx)
 
 ## Limpieza de la base de datos:
 
-Se procede primero a cargar la base de datos
+Se procede primero a cargar la base de datos. La base de datos original se puede descargar en el siguiente [link]
 
 ```{r,echo=T,message=FALSE,warning=FALSE}
 Informacion <- read_excel("Ask A Manager Salary Survey 2021 (Responses).xlsx")
