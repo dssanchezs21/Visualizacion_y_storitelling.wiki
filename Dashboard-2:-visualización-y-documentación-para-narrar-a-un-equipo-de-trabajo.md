@@ -540,3 +540,5 @@ for (i in 1:length(valoresna)){
 El mismo procedimiento planteado anteriomente con la variable "Country" se realiza para la homogenización de esta columna. Al ser un proceso extenso y por cuestión no tiempo no será presentado en este informe.
 
 Posteriormente se extrae la base de datos para realizar en dashboard en google data studio
+
+La anterior documentación se puede descargar como un archivo PDF en el siguiente [link](https://github.com/dssanchezs21/Visualizacion_y_storitelling/blob/main/Documentacion.pdf)
