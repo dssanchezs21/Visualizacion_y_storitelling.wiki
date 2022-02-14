@@ -544,3 +544,8 @@ Posteriormente se extrae la base de datos para realizar en dashboard en google d
 La anterior documentación se puede descargar como un archivo PDF en el siguiente [link](https://github.com/dssanchezs21/Visualizacion_y_storitelling/blob/main/Documentacion.pdf)
 
 ## 2.Dashboard:
+El dashboard realizado en google data studio se ve de la siguiente manera:
+
+![](https://github.com/dssanchezs21/Visualizacion_y_storitelling/blob/main/dashboard.PNG)
+
+Para acceder e interactuar con el darle clic al siguiente [enlace](https://datastudio.google.com/reporting/631842d6-2cfe-4562-84de-cc8d3f861bfe)
